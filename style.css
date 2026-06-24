@@ -1,3 +1,7 @@
+#display::placeholder {
+  color: white;
+}
+
 body {
   margin: 0;
   display: flex;
@@ -21,7 +25,6 @@ body {
   background-color: hsl(0, 2%, 11%);
   color: white;
 }
-
 #keys {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
